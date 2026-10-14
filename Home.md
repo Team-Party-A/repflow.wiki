@@ -1,1 +1,19 @@
-Welcome to the repflow wiki!
+# RepFlow Wiki
+
+RepFlow 是一个用 Apple Watch 自动计次的健身记录 App：开组前选好动作，组内由手表自动数次数，训练记录同步到 iPhone 和后端。
+
+> **文档存放约定**：正式交付文档（需求、设计、测试、部署、ADR 等）放在仓库的 [`/docs`](https://github.com/Team-Party-A/repflow/tree/dev/docs)，随代码 PR 一起更新和审查。Wiki 只放过程文档：章程、会议纪要、周报、开发计划。
+
+## 页面导航
+
+| 页面 | 内容 |
+| --- | --- |
+| [[团队章程]] | 会议节奏、沟通与决策规则（草案） |
+| [[会议纪要模板]] | 每次例会纪要照此填写 |
+| [[会议纪要索引]] | 历次例会纪要的列表 |
+| [[开发计划]] | 迭代安排，对应仓库 Milestones |
+
+## 仓库内规范
+
+- [CONTRIBUTING.md](https://github.com/Team-Party-A/repflow/blob/dev/CONTRIBUTING.md)：分支、提交信息、PR、Issue 规范
+- [AGENTS.md](https://github.com/Team-Party-A/repflow/blob/dev/AGENTS.md)：人和 agent 共用的工程规范
